@@ -17,11 +17,11 @@
       
     <h1>Betelhem Solomon</h1>
     <img src="images/profile.png" alt="Image of Betelhem solomon " title="Betelhem solomon" width="200" height="200">
-    <p>Software Engineering Student at <abbr title="Addis Ababa Science and Technology University ,2026(Gc)">AASTU</abbr> </p>
+    <p class="tagline">Software Engineering Student at <abbr title="Addis Ababa Science and Technology University ,2026(Gc)">AASTU</abbr> </p>
     
-    <button type="button" 
+    <button type="button" class="btn" 
 onclick="document.getElementById('hireDialog').showModal()">Hire me</button> 
-<dialog id="hireDialog"> 
+<dialog  id= "hireDialog"> 
 <h2>Available for internships</h2> 
 <p>I am available for internships and freelance web projects from June 2027.</p> 
 <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" 
@@ -164,7 +164,7 @@ optimum="1">20%</meter>
      <section id="projects">
       <h2>Projects</h2>
 
-      <article>
+      <article class="card">
       <h3> C++ Learning Registration and Evaluation System</h3>
       <p><a href="images/Project-c++-Learning.png">
         <img src="images/Project-c++-Learning.png" alt="System testing with real time values" title=" C++ Learning Registration and Evaluation System"  width="200" height="200">
@@ -174,7 +174,7 @@ optimum="1">20%</meter>
       It also integrates a registration and evaluation mechanism to know which level you belong.</p>
       </article>
 
-      <article>
+      <article class="card">
       <h3>Adaptive trafic signal control system</h3>
       <p><a href="images/Project-Traffic.png">
         <img src="images/Project-Traffic.png" alt=" System testing with real values" title="adaptive trafic signal control system" width="200" height="200">
@@ -183,7 +183,7 @@ optimum="1">20%</meter>
       <p>This project focuses on developing an adaptive traffic signal control system that can adjust to varying traffic conditions in real-time.</p>
       </article>
 
-      <article>
+      <article class="card">
       <h3>INFNOVA website</h3>
       <p><a href="images/Project-infnova-website.png">
         <img src="images/Project-infnova-website.png" alt="Simple learning course website" title="INFNOVA website" width="200" height="200">
@@ -373,8 +373,8 @@ width="600" height="300" title="Map of my university campus">
   </fieldset> 
     </select>
     <br>
-    <button type="submit">Send message</button>
-    <button type="reset">clear </button>
+    <button type="submit" class="btn">Send message</button>
+    <button type="reset" class="btn">clear </button>
 
   </form>
 </main>
@@ -428,6 +428,7 @@ width="600" height="300" title="Map of my university campus">
      skillctx.fillRect(225, 58, 45, 72);
      
    
+   
     skillctx.fillStyle = "#14213d";
     skillctx.font = "11px Arial";
     skillctx.textAlign = "center";
@@ -436,6 +437,10 @@ width="600" height="300" title="Map of my university campus">
     skillctx.fillText("python", 117, 144);
     skillctx.fillText("JavaScript", 187, 144);
     skillctx.fillText("Embedded", 257, 144);
+    
+
+    
+
 
 </script>
 
