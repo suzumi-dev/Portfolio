@@ -314,13 +314,13 @@ header .tagline {
     color: rgba(255, 255, 255, 0.85);
 }
 
-header nav a:link,
-header nav a:visited {
+nav a:link,
+nav a:visited {
     color: white;
     border-color: rgba(255, 255, 255, 0.6);
 }
 
-header nav a:hover {
+nav a:hover {
     background-color: rgba(255, 255, 255, 0.15);
 }
 
@@ -371,7 +371,7 @@ dialog::backdrop {
     .screenshot{
         float:left;
         width:45%;
-        margin :0 1.5rem 1rem 0;/* space on the right and below ,where the text is*/
+        margin :0 1.5rem 1rem 0; 
     }
 .card h3, 
 .card details{
@@ -381,10 +381,16 @@ dialog::backdrop {
     overflow:auto;
 }
 pre {
-    background-color:#afd0eb;
-    color:#e4e9fo;
+    background-color: #22313f;
+    color:#e4e9f0;
     padding :1rem;
     overflow:auto;
 }
-
+body > nav {
+    position:sticky;
+    top:0;
+    background-color:#ob2d55;
+    text-align:center;
+    padding :0.5rem;
+}
 
